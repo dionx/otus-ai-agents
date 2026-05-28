@@ -1,0 +1,10 @@
+/.venv
+/.idea
+/.vscode
+/.env
+/lectures
+__pycache__
+/ClassWorks
+/datasets
+catboost_info
+*.iml
